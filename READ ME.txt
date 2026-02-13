@@ -1,0 +1,14 @@
+# Face Detection using OpenCV
+
+Face detection using OpenCV Haar Cascade.
+
+## Features
+- Image face detection
+- Video face detection
+- Webcam real-time face detection
+
+## Installation
+pip install -r requirements.txt
+
+## Run
+python src/face_detection_webcam.py
